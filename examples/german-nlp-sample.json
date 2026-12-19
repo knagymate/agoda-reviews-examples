@@ -1,0 +1,8 @@
+{
+  "hotelUrl": "https://www.agoda.com/baiyoke-sky-hotel/hotel/bangkok-th.html",
+  "language": "de",
+  "enabledProviders": [
+    "Agoda"
+  ],
+  "maxReviewsPerHotel": 50
+}

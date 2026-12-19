@@ -1,0 +1,9 @@
+{
+  "hotelUrl": "https://www.agoda.com/baiyoke-sky-hotel/hotel/bangkok-th.html",
+  "sortBy": "MOST_RECENT",
+  "cutoffDate": "2026-12-01",
+  "enabledProviders": [
+    "Agoda"
+  ],
+  "maxReviewsPerHotel": 50
+}

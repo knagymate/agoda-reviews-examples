@@ -1,0 +1,9 @@
+{
+  "hotelUrl": "https://www.agoda.com/v-hotel-lavender/hotel/singapore-sg.html",
+  "sortBy": "MOST_RECENT",
+  "enabledProviders": [
+    "Agoda"
+  ],
+  "aggregateRatings": true,
+  "maxReviewsPerHotel": 50
+}

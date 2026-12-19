@@ -1,0 +1,8 @@
+{
+  "hotelUrl": "https://www.agoda.com/ibis-budapest-city/hotel/budapest-hu.html",
+  "enabledProviders": [
+    "Agoda",
+    "Booking.com"
+  ],
+  "maxReviewsPerHotel": 50
+}
